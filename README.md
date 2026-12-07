@@ -18,7 +18,9 @@ npm run test
 npm run build
 ```
 
-Copy the contents of `dist/` to the server directory served at `https://www.bleuio.com/virtual-peripheral/`. Vite is configured with that base path. Web Serial needs HTTPS (or localhost).
+The build uses relative asset paths, so it works from either `https://www.bleuio.com/virtual-peripheral/` or `https://smart-sensor-devices-ab.github.io/ble-virtual-peripheral/dist/`.
+
+For GitHub Pages deployed from the repository root, run `npm run build`, commit the complete `dist/` directory (including `assets/` and `bleuio-logo.png`), and push it. Then open the `/dist/` URL. Rebuild and commit `dist/` after each source change; pushing source files alone does not update the deployed page. Web Serial needs HTTPS (or localhost).
 
 ## Firmware and hardware
 

@@ -290,7 +290,7 @@ function App() {
         <div className="brand">
           <img
             className="brandLogo"
-            src="/virtual-peripheral/bleuio-logo.png"
+            src={`${import.meta.env.BASE_URL}bleuio-logo.png`}
             alt="BleuIO"
           />
           <div>
