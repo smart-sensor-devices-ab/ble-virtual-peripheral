@@ -411,7 +411,6 @@ function App() {
                 </option>
               ))}
             </select>
-            <small>100 ms is a good starting point.</small>
           </label>
         </div>
         <div className="modeRow">
